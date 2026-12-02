@@ -2182,21 +2182,6 @@
   },
   {
     "category": "cocktails",
-    "src": "assets/all/cocktails-004.jpg",
-    "filename": "NM-S.Suite-004.jpg",
-    "width": 1024,
-    "height": 1536,
-    "source": "https://nivedhamphotography.pixieset.com/ssuitebysalute/cocktailhour/",
-    "assetSource": "https://images.pixieset.com/474709721/93f8d72fca8b6af37a7b3a388aee471c-xlarge.jpg",
-    "credit": "@nivedhamphotography",
-    "sha256": "07845b8ba2cdb84129ad4f298a96e81a5633f4e83e679232003d011005f9312c",
-    "thumb360": "assets/thumbs/360/cocktails-004-360.webp",
-    "thumb720": "assets/thumbs/720/cocktails-004-720.webp",
-    "sourcePhotoId": 21101131899,
-    "sourceCapturedAt": "2026-11-23T21:55:16.793Z"
-  },
-  {
-    "category": "cocktails",
     "src": "assets/all/cocktails-005.jpg",
     "filename": "NM-S.Suite-005.jpg",
     "width": 1024,
@@ -6337,21 +6322,6 @@
   },
   {
     "category": "ceremony",
-    "src": "assets/nivedha-current/nivedha-69c1c6290b902dca.jpg",
-    "width": 1024,
-    "height": 1536,
-    "sha256": "69c1c6290b902dca3abb2a7f165bebca1f6760b334fa43d63a913d3d609353f5",
-    "thumb360": "assets/nivedha-current/nivedha-69c1c6290b902dca-360.webp",
-    "thumb720": "assets/nivedha-current/nivedha-69c1c6290b902dca-720.webp",
-    "filename": "NM-S.Suite-306.jpg",
-    "source": "https://nivedhamphotography.pixieset.com/ssuitebysalute/ceremony/",
-    "assetSource": "https://images.pixieset.com/474709721/9c08cfab073d3f03f8a2c752fde75203-xlarge.jpg",
-    "credit": "@nivedhamphotography",
-    "sourcePhotoId": 21124033395,
-    "sourceCapturedAt": "2026-11-23T21:55:16.793Z"
-  },
-  {
-    "category": "ceremony",
     "src": "assets/nivedha-current/nivedha-cd1b7dcb3e34b4fb.jpg",
     "width": 1024,
     "height": 1536,
@@ -7128,21 +7098,6 @@
     "assetSource": "https://images.pixieset.com/474709721/52af3b064a2b36ec0dac1d4f64a917fd-xlarge.jpg",
     "credit": "@nivedhamphotography",
     "sourcePhotoId": 21124081805,
-    "sourceCapturedAt": "2026-11-23T21:55:16.793Z"
-  },
-  {
-    "category": "ceremony",
-    "src": "assets/nivedha-current/nivedha-1214038ec70251ca.jpg",
-    "width": 1024,
-    "height": 1536,
-    "sha256": "1214038ec70251cafd1f2affd8f8baf3f9447a86508bf95fa563224694269042",
-    "thumb360": "assets/nivedha-current/nivedha-1214038ec70251ca-360.webp",
-    "thumb720": "assets/nivedha-current/nivedha-1214038ec70251ca-720.webp",
-    "filename": "NM-S.Suite-437.jpg",
-    "source": "https://nivedhamphotography.pixieset.com/ssuitebysalute/ceremony/",
-    "assetSource": "https://images.pixieset.com/474709721/a716709dde55e0a8b60e4bfb543dc0d7-xlarge.jpg",
-    "credit": "@nivedhamphotography",
-    "sourcePhotoId": 21124083874,
     "sourceCapturedAt": "2026-11-23T21:55:16.793Z"
   },
   {

@@ -1,0 +1,63 @@
+{
+  "version": 1,
+  "scope": "ssuite.org website only; external source gallery is not modified",
+  "exclusions": [
+    {
+      "reason": "Explicit website-wide removal requested by Shama; do not reimport this frame or derived crops/variants. Distinct neighboring photos are not excluded.",
+      "referenceUpload": "IMG_9211.png",
+      "sourcePhotoId": 21101131899,
+      "filename": "NM-S.Suite-004.jpg",
+      "sourceCollection": "cocktailhour",
+      "sourceImageKey": "93f8d72fca8b6af37a7b3a388aee471c",
+      "fullSHA256": "07845b8ba2cdb84129ad4f298a96e81a5633f4e83e679232003d011005f9312c",
+      "removedWebsitePaths": [
+        "gallery/assets/all/cocktails-004.jpg",
+        "gallery/assets/thumbs/720/cocktails-004-720.webp",
+        "gallery/assets/thumbs/360/cocktails-004-360.webp"
+      ],
+      "variantSHA256": [
+        "07845b8ba2cdb84129ad4f298a96e81a5633f4e83e679232003d011005f9312c",
+        "d9c544bc63b19c42f8ba510b2ce97fdf12e371f7e35ff4ef6bfdd50b3a520f06",
+        "b3aa967f3be25fe83c822c0812d55164e066e1b41167d4f7a4c96c71b06013ec"
+      ]
+    },
+    {
+      "reason": "Explicit website-wide removal requested by Shama; do not reimport this frame or derived crops/variants. Distinct neighboring photos are not excluded.",
+      "referenceUpload": "IMG_9212.png",
+      "sourcePhotoId": 21124033395,
+      "filename": "NM-S.Suite-306.jpg",
+      "sourceCollection": "ceremony",
+      "sourceImageKey": "9c08cfab073d3f03f8a2c752fde75203",
+      "fullSHA256": "69c1c6290b902dca3abb2a7f165bebca1f6760b334fa43d63a913d3d609353f5",
+      "removedWebsitePaths": [
+        "gallery/assets/nivedha-current/nivedha-69c1c6290b902dca-360.webp",
+        "gallery/assets/nivedha-current/nivedha-69c1c6290b902dca-720.webp",
+        "gallery/assets/nivedha-current/nivedha-69c1c6290b902dca.jpg"
+      ],
+      "variantSHA256": [
+        "17750ff3ba989ac9165d8d27dcd57a25ade6c6293a9829f20646888d96039d21",
+        "eb7db2f7ae00f2a0bba29fd8c3a322146a8eacd831cfbb6c7b46c36419846f29",
+        "69c1c6290b902dca3abb2a7f165bebca1f6760b334fa43d63a913d3d609353f5"
+      ]
+    },
+    {
+      "reason": "Explicit website-wide removal requested by Shama; do not reimport this frame or derived crops/variants. Distinct neighboring photos are not excluded.",
+      "referenceUpload": "IMG_9213.png",
+      "sourcePhotoId": 21124083874,
+      "filename": "NM-S.Suite-437.jpg",
+      "sourceCollection": "ceremony",
+      "sourceImageKey": "a716709dde55e0a8b60e4bfb543dc0d7",
+      "fullSHA256": "1214038ec70251cafd1f2affd8f8baf3f9447a86508bf95fa563224694269042",
+      "removedWebsitePaths": [
+        "gallery/assets/nivedha-current/nivedha-1214038ec70251ca-360.webp",
+        "gallery/assets/nivedha-current/nivedha-1214038ec70251ca-720.webp",
+        "gallery/assets/nivedha-current/nivedha-1214038ec70251ca.jpg"
+      ],
+      "variantSHA256": [
+        "10dd73a3e0eb9e81b6ba1c2ee58ff70aeaf539e35e00f774310318d338626fe2",
+        "b2a0452b0e8ff6443d2d2f4017f0a7191b61dacd9766db39636481db5db6bca5",
+        "1214038ec70251cafd1f2affd8f8baf3f9447a86508bf95fa563224694269042"
+      ]
+    }
+  ]
+}
